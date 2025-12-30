@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "createdAt": "2025-12-24T15:33:48.419Z",
+    "version": 1
+  },
+  "admin": {
+    "email": "admin@molayo.com",
+    "passwordHash": "$2a$12$iFXQ31dvlXeQhw3jg96LxuBxn177umym3YP9BnxJGz2BJfS1Jhwya"
+  },
+  "categories": [
+    {
+      "id": "cat_f806f5f4987cc04a98434b5c",
+      "name": "Home Appliances",
+      "slug": "home-appliances"
+    },
+    {
+      "id": "cat_a54c7a42f05e583f14de3a9b",
+      "name": "Cleaning & Organization",
+      "slug": "cleaning-organization"
+    },
+    {
+      "id": "cat_b14ca5d44ce4a2438e88cabb",
+      "name": "Kitchen & Cookware",
+      "slug": "kitchen-cookware"
+    },
+    {
+      "id": "cat_1277df2478ab679dd5f36a35",
+      "name": "Lifestyle & Hydration",
+      "slug": "lifestyle-hydration"
+    },
+    {
+      "id": "cat_6675923e847e9aa91786bb2a",
+      "name": "Content Creation",
+      "slug": "content-creation"
+    }
+  ],
+  "products": [
+    {
+      "id": "prd_4af123a94c225e7856115f49",
+      "name": "Nano Wall Hooks (10-Pack)",
+      "slug": "nano-wall-hooks-10-pack",
+      "description": "Strong, residue-free hooks for clean organization. Ideal for kitchen tools, bathroom accessories, and lightweight décor.",
+      "categoryId": "cat_a54c7a42f05e583f14de3a9b",
+      "price": 6500,
+      "compareAtPrice": 8500,
+      "currency": "NGN",
+      "inventory": 120,
+      "images": [
+        "https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "featured": true,
+      "createdAt": "2025-12-24T15:33:48.416Z",
+      "updatedAt": "2025-12-24T15:33:48.418Z"
+    },
+    {
+      "id": "prd_f0e3ccb4ca4732dfb517f5ec",
+      "name": "Premium Microfiber Mop",
+      "slug": "premium-microfiber-mop",
+      "description": "High-absorbency microfiber mop with smooth glide and easy wring. Designed for fast, streak-free cleaning.",
+      "categoryId": "cat_a54c7a42f05e583f14de3a9b",
+      "price": 18500,
+      "compareAtPrice": 22500,
+      "currency": "NGN",
+      "inventory": 40,
+      "images": [
+        "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "featured": true,
+      "createdAt": "2025-12-24T15:33:48.419Z",
+      "updatedAt": "2025-12-24T15:33:48.419Z"
+    },
+    {
+      "id": "prd_942556b7056d5ee0288dd6ae",
+      "name": "Double-Wall Water Bottle (1L)",
+      "slug": "double-wall-water-bottle-1l",
+      "description": "Insulated bottle for all-day hydration. Minimal look, premium feel—perfect for home, office, and errands.",
+      "categoryId": "cat_1277df2478ab679dd5f36a35",
+      "price": 14500,
+      "compareAtPrice": 17000,
+      "currency": "NGN",
+      "inventory": 65,
+      "images": [
+        "https://images.unsplash.com/photo-1526401485004-2aa7a033e354?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "featured": false,
+      "createdAt": "2025-12-24T15:33:48.419Z",
+      "updatedAt": "2025-12-24T15:33:48.419Z"
+    },
+    {
+      "id": "prd_6dc43d007a1271b5da6516b2",
+      "name": "Non-Stick Cookware Set (3-Piece)",
+      "slug": "non-stick-cookware-set-3-piece",
+      "description": "Reliable non-stick cookware for everyday meals. Even heat distribution and easy clean-up.",
+      "categoryId": "cat_b14ca5d44ce4a2438e88cabb",
+      "price": 49500,
+      "compareAtPrice": 56000,
+      "currency": "NGN",
+      "inventory": 18,
+      "images": [
+        "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "featured": true,
+      "createdAt": "2025-12-24T15:33:48.419Z",
+      "updatedAt": "2025-12-24T15:33:48.419Z"
+    },
+    {
+      "id": "prd_ebe5da5f2d15a388999446f0",
+      "name": "Foldable Shoe Rack (5-Tier)",
+      "slug": "foldable-shoe-rack-5-tier",
+      "description": "Space-saving shoe rack with a clean silhouette. Easy setup for tidy entryways and closets.",
+      "categoryId": "cat_a54c7a42f05e583f14de3a9b",
+      "price": 26500,
+      "compareAtPrice": 32000,
+      "currency": "NGN",
+      "inventory": 22,
+      "images": [
+        "https://images.unsplash.com/photo-1616627984399-2ea3f70c17b8?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "featured": false,
+      "createdAt": "2025-12-24T15:33:48.419Z",
+      "updatedAt": "2025-12-24T15:33:48.419Z"
+    },
+    {
+      "id": "prd_cb8ae3342a522ff0d7ab1c54",
+      "name": "Compact Electric Kettle (1.7L)",
+      "slug": "compact-electric-kettle-17l",
+      "description": "Fast-boil electric kettle with a premium finish. Built for everyday comfort—tea, coffee, and quick meals.",
+      "categoryId": "cat_f806f5f4987cc04a98434b5c",
+      "price": 35500,
+      "compareAtPrice": 39000,
+      "currency": "NGN",
+      "inventory": 14,
+      "images": [
+        "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "featured": true,
+      "createdAt": "2025-12-24T15:33:48.419Z",
+      "updatedAt": "2025-12-24T15:33:48.419Z"
+    },
+    {
+      "id": "prd_19cacf55bb9c515d82e4f623",
+      "name": "Phone Tripod Stand (Content Kit)",
+      "slug": "phone-tripod-stand-content-kit",
+      "description": "Stable tripod + mount for clean shots. Great for creators, product photography, and quick reels.",
+      "categoryId": "cat_6675923e847e9aa91786bb2a",
+      "price": 21500,
+      "compareAtPrice": 25000,
+      "currency": "NGN",
+      "inventory": 33,
+      "images": [
+        "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "featured": false,
+      "createdAt": "2025-12-24T15:33:48.419Z",
+      "updatedAt": "2025-12-24T15:33:48.419Z"
+    },
+    {
+      "id": "prd_7f9953af903f3919e8f64ccb",
+      "name": "Clip-On LED Ring Light",
+      "slug": "clip-on-led-ring-light",
+      "description": "Soft, flattering light for content and video calls. Adjustable brightness with a minimal look.",
+      "categoryId": "cat_6675923e847e9aa91786bb2a",
+      "price": 16500,
+      "compareAtPrice": 19500,
+      "currency": "NGN",
+      "inventory": 48,
+      "images": [
+        "https://images.unsplash.com/photo-1618750395224-9a0a90fdc6bd?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "featured": true,
+      "createdAt": "2025-12-24T15:33:48.419Z",
+      "updatedAt": "2025-12-24T15:33:48.419Z"
+    }
+  ],
+  "orders": [],
+  "site": {
+    "brand": {
+      "name": "Molayo",
+      "tagline": "Quality Imports for Home & Lifestyle"
+    },
+    "home": {
+      "hero": {
+        "images": [
+          "https://bafybeiay2cdhoatyhdp6ldh3epmmvqx5ncwtlef3nk5c76i4ce4ghvo6su.ipfs.w3s.link/cover%201.jpg",
+          "https://bafybeigqkrmehppxje7ayusmsqmtmvclypdrwdlwj7ojqieuu2mzfe53lu.ipfs.w3s.link/cover%202.jpg"
+        ]
+      },
+      "highlights": [
+        {
+          "title": "Nationwide Shipping",
+          "subtitle": "We deliver to every corner of the country.",
+          "icon": "truck"
+        },
+        {
+          "title": "Best Quality",
+          "subtitle": "Premium imports you can trust.",
+          "icon": "badge"
+        },
+        {
+          "title": "Best Offers",
+          "subtitle": "Buy one or buy in bulk—your way.",
+          "icon": "tag"
+        },
+        {
+          "title": "Secure Payments",
+          "subtitle": "Dummy checkout today, real gateways later.",
+          "icon": "lock"
+        }
+      ],
+      "tiles": [
+        {
+          "title": "Shop Premium Imports",
+          "subtitle": "Household & lifestyle essentials.",
+          "ctaLabel": "Shop now",
+          "href": "/shop",
+          "image": "https://bafybeib76ntw3lyczmgs5vbmgnkc35eexllhquklqsb2u2asoognohp5pq.ipfs.w3s.link/shopping.jpg"
+        },
+        {
+          "title": "Smart Buys, Minimal Living",
+          "subtitle": "Organization, cookware, hydration.",
+          "ctaLabel": "Explore",
+          "href": "/shop",
+          "image": "https://bafybeihughqhgg3bwbozoh636a2filt4ugk2hxg2o4cbkroeqbgsllbqry.ipfs.w3s.link/buy.jpg"
+        }
+      ]
+    }
+  }
+}
